@@ -1,19 +1,19 @@
 {
  "tema": {
   "karanlik": {
-   "vurgu": "#E5324F",
-   "zemin": "#0B0D14"
+   "vurgu": "#2F81F7",
+   "zemin": "#0A1730"
   },
   "aydinlik": {
-   "vurgu": "#C81E3F",
-   "zemin": "#F5F6FA"
+   "vurgu": "#1D63D8",
+   "zemin": "#F3F7FD"
   }
  },
  "guncelleme": {
-  "surumKodu": 12,
-  "surum": "1.6.0",
-  "apk": "cyber-tv-1.6.0.apk",
-  "sha256": "27af2c94295c16938766cb7e81644bacb03baf1422b874bbebffb470823c042b",
-  "notlar": "Yeni kompakt kanal ekranı; Ayarlar'dan ızgara, liste ya da büyük kart seçilir. Basılı tutunca açılan menü artık kapanmıyor. Yazılar daha okunaklı."
+  "surumKodu": 13,
+  "surum": "1.6.1",
+  "apk": "cyber-tv-1.6.1.apk",
+  "sha256": "4eb57e2ccd52a431d688de7ab1a5221db6cba0d552f13ae85b962ffec5b5d268",
+  "notlar": "Kanal izlerken kumandanın sağ tuşu sonraki kanala geçer."
  }
 }

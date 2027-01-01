@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 24,
-  "surum": "1.12.2",
-  "apk": "cyber-tv-1.12.2.apk",
-  "sha256": "45cca71d5ff0999fb94c116006285efc78f619d0d2697d87bb4efc8352ff7864",
-  "notlar": "TV'de açılmayan Google yedek ekranı yerine telefonla yedekleme yolu geldi."
+  "surumKodu": 25,
+  "surum": "1.13.0",
+  "apk": "cyber-tv-1.13.0.apk",
+  "sha256": "3b40b51b31dd003fe74ae7840b73cd83efab72bb33c3a97a509ec49d4c20e4a4",
+  "notlar": "Google hesabı: favoriler ve listeler Drive'ınıza yedeklenir, telefon ve TV arasında kendiliğinden eşitlenir. Ayarlar > Google hesabını bağla."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

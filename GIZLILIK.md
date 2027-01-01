@@ -2,9 +2,11 @@
 
 CYBER TV kişisel kullanım için yapılmış bir canlı televizyon uygulamasıdır. Reklam ve kullanım izleme içermez; geliştiriciye ait bir sunucuya kişisel veri göndermez.
 
-## Cihazda kalanlar
+## Cihazda saklananlar
 
 Favoriler, listeler, ayarlar, izleme geçmişi, PIN ve eklenen IPTV adresleri cihazda saklanır.
+
+Cihazınızda Android'in kendi Google yedeklemesi açıksa favoriler, listeler ve ayarlar (PIN'in özeti dahil) Android tarafından Google hesabınıza yedeklenir. Bunu cihaz ayarlarından kapatabilirsiniz. İzleme geçmişi ve IPTV adresleri bu yedeğe girmez.
 
 ## Google hesabı (isteğe bağlı)
 

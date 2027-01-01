@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 23,
-  "surum": "1.12.1",
-  "apk": "cyber-tv-1.12.1.apk",
-  "sha256": "0e8238d6367516616264f8b6d477857184dcea435ed2fffdb18064a9b41ec122",
-  "notlar": "Açılış animasyonu 2,5 saniyeye uzatıldı."
+  "surumKodu": 24,
+  "surum": "1.12.2",
+  "apk": "cyber-tv-1.12.2.apk",
+  "sha256": "45cca71d5ff0999fb94c116006285efc78f619d0d2697d87bb4efc8352ff7864",
+  "notlar": "TV'de açılmayan Google yedek ekranı yerine telefonla yedekleme yolu geldi."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

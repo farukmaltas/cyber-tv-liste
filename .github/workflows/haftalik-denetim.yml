@@ -1,0 +1,67 @@
+name: Haftalık kanal denetimi
+
+on:
+  schedule:
+    - cron: "23 3 * * 1" # Pazartesi 06.23 (Türkiye)
+  workflow_dispatch: # Actions sayfasındaki "Run workflow" düğmesi
+  push:
+    branches: [main]
+    paths: ["denetim/*.py", ".github/workflows/haftalik-denetim.yml"]
+
+permissions:
+  contents: write # kanallar.json ve raporu yazmak
+  issues: write # bakılması gereken bir şey çıkınca haber vermek
+  actions: write # zamanlamayı açık tutmak
+
+concurrency: haftalik-denetim
+
+jobs:
+  denetle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash # Denetim hata verirse "tee" bunu gizlemesin (pipefail)
+    steps:
+      # Dışarıdan hazır eklenti kullanılmaz; yıllarca bakım istemesin.
+      - name: Depoyu al
+        run: git clone --quiet --depth 1 "https://github.com/$GITHUB_REPOSITORY" depo
+
+      - name: Kuralları sına
+        working-directory: depo
+        run: python3 -m unittest discover denetim
+
+      - name: Kanalları denetle
+        working-directory: depo
+        run: python3 denetim/denetle.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Sonucu kaydet
+        working-directory: depo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kanallar.json denetim/durum.json denetim/RAPOR.md
+          git diff --cached --quiet || git commit --quiet -m "Haftalık kanal denetimi"
+          git remote set-url origin "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"
+          for i in 1 2 3; do git pull --quiet --rebase origin main && git push --quiet origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep 15; done
+          exit 1
+
+      - name: Gerekirse haber ver
+        working-directory: depo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s denetim/uyari.md ] || exit 0
+          { echo "@$GITHUB_REPOSITORY_OWNER haftalık denetimde bakılması gereken bir şey çıktı:"; echo; cat denetim/uyari.md; } > /tmp/uyari.md
+          no=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "Kanal denetimi uyarısı in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$no" ]; then gh issue comment "$no" -R "$GITHUB_REPOSITORY" --body-file /tmp/uyari.md
+          else gh issue create -R "$GITHUB_REPOSITORY" --title "Kanal denetimi uyarısı" --body-file /tmp/uyari.md; fi
+
+      # GitHub, 60 gün hareketsiz kalan depolarda zamanlamayı kapatır; her denetim bunu yeniler.
+      - name: Zamanlamayı açık tut
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/haftalik-denetim.yml/enable"

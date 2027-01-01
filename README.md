@@ -11,3 +11,12 @@ CYBER TV uygulaması güncel kanal listesini bu depodaki `kanallar.json` dosyas�
 ## uygulama.json
 
 Uygulamanın görünümü ve yeni sürüm bilgisi. `vurgu` düğme rengi, `zemin` arka plan rengidir; `tema` içine `"arkaPlan": "resim.webp"` eklenirse bu depodaki resim kullanılır. Yeni sürüm bilgisi `guncelleme` alanında durur ve elle yazılmaz.
+
+## Haftalık otomatik denetim
+
+GitHub her pazartesi sabahı bütün yayın adreslerini kendisi sınar ve sonucu [`denetim/RAPOR.md`](denetim/RAPOR.md) dosyasına yazar. Başka bir programa ya da hizmete bağlı değildir.
+
+- İki denetim üst üste açılmayan adres listeden çıkar, düzelirse geri gelir. Yayıncının kendi sayfasında güvenilir yeni adres bulunursa eklenir.
+- Elle bakılması gereken bir şey çıkarsa **Issues** bölümünde bildirim açılır.
+- Hemen denetlemek için: **Actions → Haftalık kanal denetimi → Run workflow**.
+- Durdurmak için: aynı sayfada sağ üstteki **⋯ → Disable workflow**.

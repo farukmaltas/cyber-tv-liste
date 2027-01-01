@@ -10,10 +10,10 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 9,
-  "surum": "1.5.1",
-  "apk": "cyber-tv-1.5.1.apk",
-  "sha256": "34a186c0327d2727418d8ce5fd1704d29a7529f4422db7a6de174471ecb36f96",
-  "notlar": "Yeni uygulama simgesi ve istediğiniz kanal sırası."
+  "surumKodu": 10,
+  "surum": "1.5.2",
+  "apk": "cyber-tv-1.5.2.apk",
+  "sha256": "232168141afcdcbe227e4e21de3366c615a374238b5f0bb681c62fb93d059459",
+  "notlar": "TV afişi yeni simgeye uygun hale geldi."
  }
 }

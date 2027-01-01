@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 16,
-  "surum": "1.8.0",
-  "apk": "cyber-tv-1.8.0.apk",
-  "sha256": "70596cf3d570efefa221442fc6e171c0d0a4a78755aafd65e633009fff84c9c9",
-  "notlar": "Kanalların gerçek logoları geldi; menü, ayarlar ve oynatıcı ikonları artık renkli."
+  "surumKodu": 17,
+  "surum": "1.8.1",
+  "apk": "cyber-tv-1.8.1.apk",
+  "sha256": "452e2d9a0cc8dc8a79e51167a483f5f71fe70ea66544d11de8f0d405d44db239",
+  "notlar": "TV'de yazılar daha kalın ve okunur; açık temada ikon renkleri canlandı."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

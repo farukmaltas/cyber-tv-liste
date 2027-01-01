@@ -1,1 +1,9 @@
-# cyber-tv-liste
+# CYBER TV kanal listesi
+
+CYBER TV uygulaması güncel kanal listesini bu depodaki `kanallar.json` dosyasından okur. Depo herkese açık (public) olmalıdır.
+
+- Uygulama açılışta ve arka planda yaklaşık saatte bir bakar. Hemen almak için: **Ayarlar → Kanal listesini güncelle**. GitHub değişikliği birkaç dakika gecikmeli gösterebilir.
+- Her kanal tek satırdır. `streams` yayın adresleri, `page` yayıncının canlı yayın sayfasıdır.
+- `id` değiştirilmemeli; favoriler buna bağlıdır. Aynı `id` iki kez kullanılmamalıdır.
+- `rights` alanı `official_public` olmalıdır, yoksa uygulama adresi oynatmaz.
+- Dosya bozuk ya da boşsa uygulama son çalışan listeyi kullanmayı sürdürür.

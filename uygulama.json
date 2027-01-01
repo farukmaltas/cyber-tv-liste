@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 19,
-  "surum": "1.9.1",
-  "apk": "cyber-tv-1.9.1.apk",
-  "sha256": "64a2878eaf24cf910005d9d7c0d01f2bad78e1f8e46675afdee1bc2b67e5e7d1",
-  "notlar": "Ayarlar > Yedek bölümünde Google hesabına yedek görünür; yedek Drive'a da kaydedilebilir. Kanal D'ye yedek yayın adresi eklendi."
+  "surumKodu": 20,
+  "surum": "1.10.0",
+  "apk": "cyber-tv-1.10.0.apk",
+  "sha256": "d20f975bb778f7331fc04092328b18bbd0c7842ac3a201ead1cb8fa2c07087e9",
+  "notlar": "Ana sayfa sadeleşti: kanallar tek satırda ve senin sıranla. Ayarlar > Hakkında bölümüne son hata kaydı eklendi."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

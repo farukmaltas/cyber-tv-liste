@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 15,
-  "surum": "1.7.0",
-  "apk": "cyber-tv-1.7.0.apk",
-  "sha256": "2cb53480ba02385d9ced4d5d5a73f9cd901613714e42eac83646664173ba5792",
-  "notlar": "Yayın akışı artık dolu: şimdi ne var, sırada ne var ve haftalık program."
+  "surumKodu": 16,
+  "surum": "1.8.0",
+  "apk": "cyber-tv-1.8.0.apk",
+  "sha256": "70596cf3d570efefa221442fc6e171c0d0a4a78755aafd65e633009fff84c9c9",
+  "notlar": "Kanalların gerçek logoları geldi; menü, ayarlar ve oynatıcı ikonları artık renkli."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

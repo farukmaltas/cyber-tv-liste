@@ -10,10 +10,10 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 11,
-  "surum": "1.5.3",
-  "apk": "cyber-tv-1.5.3.apk",
-  "sha256": "6813e9804ed77dd8de06ce8cac8d7b4e1dd168834d1fcfaa2fba82e3ec9a7d0e",
-  "notlar": "Yayınlar canlıya daha yakın: takılmadan sonra oluşan gecikme kendiliğinden kapanır. TV afişi yenilendi."
+  "surumKodu": 12,
+  "surum": "1.6.0",
+  "apk": "cyber-tv-1.6.0.apk",
+  "sha256": "27af2c94295c16938766cb7e81644bacb03baf1422b874bbebffb470823c042b",
+  "notlar": "Yeni kompakt kanal ekranı; Ayarlar'dan ızgara, liste ya da büyük kart seçilir. Basılı tutunca açılan menü artık kapanmıyor. Yazılar daha okunaklı."
  }
 }

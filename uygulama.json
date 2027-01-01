@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 22,
-  "surum": "1.12.0",
-  "apk": "cyber-tv-1.12.0.apk",
-  "sha256": "3b5ec4073667bfb6922b2ad047f010a71ba30ef4b5871337246ef82f3e72f445",
-  "notlar": "Kısa açılış animasyonu eklendi. Ayarlar > Görünüm'den kapatılabilir."
+  "surumKodu": 23,
+  "surum": "1.12.1",
+  "apk": "cyber-tv-1.12.1.apk",
+  "sha256": "0e8238d6367516616264f8b6d477857184dcea435ed2fffdb18064a9b41ec122",
+  "notlar": "Açılış animasyonu 2,5 saniyeye uzatıldı."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

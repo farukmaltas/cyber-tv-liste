@@ -10,10 +10,10 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 13,
-  "surum": "1.6.1",
-  "apk": "cyber-tv-1.6.1.apk",
-  "sha256": "4eb57e2ccd52a431d688de7ab1a5221db6cba0d552f13ae85b962ffec5b5d268",
-  "notlar": "Kanal izlerken kumandanın sağ tuşu sonraki kanala geçer."
+  "surumKodu": 14,
+  "surum": "1.6.2",
+  "apk": "cyber-tv-1.6.2.apk",
+  "sha256": "da1d5e0acff067f5baa348e9d1537d8fb0b18977ef600534d4fc4f0174988efc",
+  "notlar": "Kanal açılırken yükleme simgesinin uzun süre dönmesi düzeltildi."
  }
 }

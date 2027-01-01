@@ -10,10 +10,15 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 14,
-  "surum": "1.6.2",
-  "apk": "cyber-tv-1.6.2.apk",
-  "sha256": "da1d5e0acff067f5baa348e9d1537d8fb0b18977ef600534d4fc4f0174988efc",
-  "notlar": "Kanal açılırken yükleme simgesinin uzun süre dönmesi düzeltildi."
- }
+  "surumKodu": 15,
+  "surum": "1.7.0",
+  "apk": "cyber-tv-1.7.0.apk",
+  "sha256": "2cb53480ba02385d9ced4d5d5a73f9cd901613714e42eac83646664173ba5792",
+  "notlar": "Yayın akışı artık dolu: şimdi ne var, sırada ne var ve haftalık program."
+ },
+ "akis": [
+  "https://iptv-epg.org/files/epg-tr.xml.gz",
+  "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz",
+  "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
+ ]
 }

@@ -1,6 +1,19 @@
 {
  "tema": {
-  "karanlik": {"vurgu": "#E5324F", "zemin": "#0B0D14"},
-  "aydinlik": {"vurgu": "#C81E3F", "zemin": "#F5F6FA"}
+  "karanlik": {
+   "vurgu": "#E5324F",
+   "zemin": "#0B0D14"
+  },
+  "aydinlik": {
+   "vurgu": "#C81E3F",
+   "zemin": "#F5F6FA"
+  }
+ },
+ "guncelleme": {
+  "surumKodu": 9,
+  "surum": "1.5.1",
+  "apk": "cyber-tv-1.5.1.apk",
+  "sha256": "34a186c0327d2727418d8ce5fd1704d29a7529f4422db7a6de174471ecb36f96",
+  "notlar": "Yeni uygulama simgesi ve istediğiniz kanal sırası."
  }
 }

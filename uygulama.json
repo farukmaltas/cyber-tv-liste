@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 21,
-  "surum": "1.11.0",
-  "apk": "cyber-tv-1.11.0.apk",
-  "sha256": "858646251166ad8045519ac16c663abc94c3c01d73f602304387aa4287eed00b",
-  "notlar": "Telefon ve TV arasında favori ve liste eşitleme: Ayarlar > Telefon ve TV'yi eşitle. Açılışta doğrudan Kanallar sekmesi açılabilir."
+  "surumKodu": 22,
+  "surum": "1.12.0",
+  "apk": "cyber-tv-1.12.0.apk",
+  "sha256": "3b5ec4073667bfb6922b2ad047f010a71ba30ef4b5871337246ef82f3e72f445",
+  "notlar": "Kısa açılış animasyonu eklendi. Ayarlar > Görünüm'den kapatılabilir."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

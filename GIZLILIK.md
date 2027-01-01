@@ -12,7 +12,7 @@ Cihazınızda Android'in kendi Google yedeklemesi açıksa favoriler, listeler v
 
 Google hesabınızı bağlarsanız uygulama yalnızca `drive.file` iznini ister. Bu izinle Google Drive'ınızda `CYBER TV yedek.json` adlı tek bir dosya oluşturur ve kullanır. Drive'ınızdaki diğer dosyaları göremez. Google şifreniz uygulamaya yazılmaz.
 
-- **Ne saklanır:** favoriler, listeler, gizli ve kilitli kanallar.
+- **Ne saklanır:** favoriler, listeler, gizli ve kilitli kanallar, kanal sırası.
 - **Ne saklanmaz:** PIN, izleme geçmişi, IPTV adresleri, diğer ayarlar.
 - **Neden:** yedeklemek ve kendi cihazlarınız arasında eşitlemek için.
 - **Kim görür:** veri cihazınızla kendi Google Drive'ınız arasında gider; geliştiriciyle ya da başkasıyla paylaşılmaz, satılmaz, reklam için kullanılmaz.

@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 30,
-  "surum": "1.15.3",
-  "apk": "cyber-tv-1.15.3.apk",
-  "sha256": "6e07fd5fe72bf0c0a8c77bf1b51b164da8506fa77567dcea0174e490f0c8bb73",
-  "notlar": "Euro Star artık uygulamanın kendi oynatıcısında açılıyor. TRT 2 ve TV8 doğrudan açılıyor. DMAX 78, TLC 79 numaraya taşındı. Altyazısı olmayan kanallarda boş altyazı seçeneği çıkmıyor."
+  "surumKodu": 31,
+  "surum": "1.15.4",
+  "apk": "cyber-tv-1.15.4.apk",
+  "sha256": "de3c1451842ed537b5756bf0022bee1be18df2d41cabcaf1c0da72ec6d143e4a",
+  "notlar": "Euro Star, sitesindeki çerez sorusuna takılmadan doğrudan açılıyor."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

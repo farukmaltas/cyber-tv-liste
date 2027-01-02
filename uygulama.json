@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 27,
-  "surum": "1.15.0",
-  "apk": "cyber-tv-1.15.0.apk",
-  "sha256": "2d86a3ea09baf5a1f3e90905475f18b22878b9fd8a752c53c112cebc7149e698",
-  "notlar": "Dört dil: Türkçe, English, Kurdî (Kurmancî), Zazakî. Ayarlar > Görünüm > Dil bölümünden seçin."
+  "surumKodu": 28,
+  "surum": "1.15.1",
+  "apk": "cyber-tv-1.15.1.apk",
+  "sha256": "acc7ce4611e8eb1b8579d6b4e293c3721468aa93acc1aa454e30b55213dc5ec9",
+  "notlar": "Dil menüsünde Zazaca'nın adı Kurdî (Zazakî) oldu."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

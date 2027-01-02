@@ -2,8 +2,8 @@
 
 Son denetim: **2027-01-02**. Bu dosyayı GitHub kendisi yazar.
 
-- Sağlam adres: **128**
-- Yurt dışından sınanamayan (bölge kısıtlı) adres: 11
+- Sağlam adres: **130**
+- Yurt dışından sınanamayan (bölge kısıtlı) adres: 12
 - Açılmayan adres: 3
 
 ## Bu denetimde yapılanlar
@@ -12,7 +12,7 @@ Değişiklik gerekmedi.
 
 ## Bakılması gerekenler
 
-- **Sports TV**: sağlam yayını yok, yayıncının sayfası da iki denetimdir açılmıyor ( SSL: CERTIFICATE_VERIFY_FAILED  certificate verify failed: self-signed certificate (_ssl.c:1081)).
+- **Sports TV**: sağlam yayını yok, yayıncının sayfası da iki denetimdir açılmıyor ( SSL: CERTIFICATE_VERIFY_FAILED  certificate verify failed: Hostname mismatch  certificate is not va).
 - **Cem TV**: sağlam yayını yok, yayıncının sayfası da iki denetimdir açılmıyor (The read operation timed out).
 - **Üniversite TV**: sağlam yayını yok, yayıncının sayfası da iki denetimdir açılmıyor ( Errno -2  Name or service not known).
 - **Tek Rumeli TV**: sağlam yayını yok, yayıncının sayfası da iki denetimdir açılmıyor ( Errno -2  Name or service not known).
@@ -28,12 +28,17 @@ Değişiklik gerekmedi.
 - **Trabzon Büyükşehir TV**: sağlam yayını yok, yayıncının sayfası da iki denetimdir açılmıyor ( Errno -2  Name or service not known).
 - **DMAX**: adresi açılmıyor ve açılacak bir sayfası yok.
 - **TLC**: adresi açılmıyor ve açılacak bir sayfası yok.
-- **Sat-7 Türk**: adresi açılmıyor ve açılacak bir sayfası yok.
 
 ## Açılmayan adresler
 
 Türkiye'de açılıyor olabilirler. Kanal, öteki adresiyle ya da yayıncının sayfasıyla açılır.
 
+- TJK TV: The read operation timed out
 - DMAX: canlı değil, kayıt
 - TLC: canlı değil, kayıt
-- Sat-7 Türk: IncompleteRead(592 bytes read)
+
+## Elle bakılacak adaylar
+
+Yayıncının sayfasında geçiyor ama o kanala ait olduğu kesin değil; eklenmedi.
+
+- Egem TV: `https://live01.iha.tv/webabone/live/playlist.m3u8`

@@ -595,16 +595,16 @@
    "sonSaglam": "2027-01-02"
   },
   "https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8": {
-   "ayrinti": "IncompleteRead(592 bytes read)",
+   "ayrinti": "",
+   "durum": "saglam",
+   "sayildi": "2027-01-02",
+   "sonSaglam": "2027-01-02"
+  },
+  "https://tjktv-live.tjk.org/tjktv.m3u8": {
+   "ayrinti": "The read operation timed out",
    "durum": "bozuk",
    "hata": 1,
    "sayildi": "2027-01-02",
-   "sonSaglam": "2027-01-01"
-  },
-  "https://tjktv-live.tjk.org/tjktv.m3u8": {
-   "ayrinti": "",
-   "durum": "saglam",
-   "sayildi": "2027-01-01",
    "sonSaglam": "2027-01-02"
   },
   "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8": {
@@ -635,6 +635,16 @@
    "durum": "kisitli"
   },
   "https://tv-e-okul01.medya.trt.com.tr/master.m3u8": {
+   "ayrinti": "",
+   "durum": "saglam",
+   "sonSaglam": "2027-01-02"
+  },
+  "https://tv-trt1.medya.trt.com.tr/master.m3u8": {
+   "ayrinti": "",
+   "durum": "saglam",
+   "sonSaglam": "2027-01-02"
+  },
+  "https://tv-trt2.medya.trt.com.tr/master.m3u8": {
    "ayrinti": "",
    "durum": "saglam",
    "sonSaglam": "2027-01-02"
@@ -710,6 +720,10 @@
    "ayrinti": "",
    "durum": "saglam",
    "sonSaglam": "2027-01-02"
+  },
+  "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3": {
+   "ayrinti": "HTTP 401",
+   "durum": "kisitli"
   },
   "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8": {
    "ayrinti": "",

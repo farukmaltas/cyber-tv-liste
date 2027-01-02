@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 26,
-  "surum": "1.14.0",
-  "apk": "cyber-tv-1.14.0.apk",
-  "sha256": "a219e3bb5f5eb6f779383ce7ec85deb0175f1da2057a1d70919634ed69261ea0",
-  "notlar": "Kanalların yerini değiştirme: kanala basılı tutun, Yerini değiştir deyin. Sıranız Google hesabınızla öteki cihaza da geçer."
+  "surumKodu": 27,
+  "surum": "1.15.0",
+  "apk": "cyber-tv-1.15.0.apk",
+  "sha256": "2d86a3ea09baf5a1f3e90905475f18b22878b9fd8a752c53c112cebc7149e698",
+  "notlar": "Dört dil: Türkçe, English, Kurdî (Kurmancî), Zazakî. Ayarlar > Görünüm > Dil bölümünden seçin."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

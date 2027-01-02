@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 29,
-  "surum": "1.15.2",
-  "apk": "cyber-tv-1.15.2.apk",
-  "sha256": "9c6e8b40352cf0c4cbee18d0e682357b35e05f7b2fe445e5f4c868192cc5adf1",
-  "notlar": "TRT Belgesel, TRT Spor ve TRT Spor Yıldız'ın resmî adresleri yenilendi. Görüntüsü gelmeyen yayında takılıp kalma giderildi. Kapanan kanal sitesi yerine açık bir uyarı çıkıyor."
+  "surumKodu": 30,
+  "surum": "1.15.3",
+  "apk": "cyber-tv-1.15.3.apk",
+  "sha256": "6e07fd5fe72bf0c0a8c77bf1b51b164da8506fa77567dcea0174e490f0c8bb73",
+  "notlar": "Euro Star artık uygulamanın kendi oynatıcısında açılıyor. TRT 2 ve TV8 doğrudan açılıyor. DMAX 78, TLC 79 numaraya taşındı. Altyazısı olmayan kanallarda boş altyazı seçeneği çıkmıyor."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

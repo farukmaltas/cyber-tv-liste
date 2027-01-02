@@ -36,7 +36,7 @@ class Oturum:
         c.set_tunnel(ad, int(host.partition(":")[2] or 443))
         return c
 
-    def al(self, url, sinir=262144):
+    def al(self, url, sinir=4 << 20):
         for _ in range(6):
             u = up.urlparse(url); key = (u.scheme, u.netloc)
             if u.scheme not in ("http", "https"): raise OSError("http(s) dışı adres")

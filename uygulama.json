@@ -10,11 +10,11 @@
   }
  },
  "guncelleme": {
-  "surumKodu": 28,
-  "surum": "1.15.1",
-  "apk": "cyber-tv-1.15.1.apk",
-  "sha256": "acc7ce4611e8eb1b8579d6b4e293c3721468aa93acc1aa454e30b55213dc5ec9",
-  "notlar": "Dil menüsünde Zazaca'nın adı Kurdî (Zazakî) oldu."
+  "surumKodu": 29,
+  "surum": "1.15.2",
+  "apk": "cyber-tv-1.15.2.apk",
+  "sha256": "9c6e8b40352cf0c4cbee18d0e682357b35e05f7b2fe445e5f4c868192cc5adf1",
+  "notlar": "TRT Belgesel, TRT Spor ve TRT Spor Yıldız'ın resmî adresleri yenilendi. Görüntüsü gelmeyen yayında takılıp kalma giderildi. Kapanan kanal sitesi yerine açık bir uyarı çıkıyor."
  },
  "akis": [
   "https://iptv-epg.org/files/epg-tr.xml.gz",

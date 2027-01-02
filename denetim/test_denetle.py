@@ -1,5 +1,6 @@
 """Karar kuralları; ağa çıkmaz. Çalıştırma: python3 -m unittest discover denetim"""
 import copy, json, unittest
+from unittest import mock
 import denetle as d
 
 A, B = "https://a.ercdn.net/kanalx/a.m3u8", "https://b.ercdn.net/kanalx/b.m3u8"
@@ -49,6 +50,18 @@ class Kurallar(unittest.TestCase):
         self.assertTrue(d.guvenli("https://tv.kanalx.com/hls/i.m3u8", k, set()))
         self.assertFalse(d.guvenli("https://live.ercdn.net/baska/i.m3u8", k, {"ercdn.net"}), "başka kanal")
         self.assertFalse(d.guvenli("https://korsan.example/kanalx.m3u8", k, {"ercdn.net"}), "bilinmeyen sunucu")
+
+    def test_kapanan_sitenin_yonlendirmesi_bozuk_sayilir(self):
+        def git(ilk, son):
+            with mock.patch.object(d.Oturum, "al", lambda self, url, *a, **k: (son, b"")): return d.sayfa(ilk)[0]
+        self.assertEqual("bozuk", git("https://www.dmax.com.tr/canli", "https://www.wbd.com/turkey"))
+        for son in ("https://haberglobal.com/canli", "https://m.haberglobal.com.tr/"): self.assertEqual("saglam", git("https://haberglobal.com.tr/canli", son))
+
+    def test_dash_yayini(self):
+        def yayin(mpd):
+            with mock.patch.object(d.Oturum, "al", lambda self, url, *a, **k: (url, mpd.encode())): return d.yayin("https://a.com/x.mpd")[0]
+        self.assertEqual("saglam", yayin('<?xml?><MPD type="dynamic">')); self.assertEqual("bozuk", yayin('<MPD type="static">'))
+        self.assertEqual("bozuk", yayin('<MPD type="dynamic"><ContentProtection/>'))
 
     def test_gercek_dosya_bicimi_korunur(self):
         ham = d.LISTE.read_text("utf-8"); self.assertEqual(ham, d.metne(json.loads(ham)))

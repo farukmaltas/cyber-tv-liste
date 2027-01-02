@@ -63,6 +63,7 @@ def yayin(url):
     sifreli = False
     try:
         o = Oturum(); taban, govde = o.al(url); metin = govde.decode("utf-8", "replace").lstrip("\ufeff\r\n ")
+        if "<MPD" in metin[:2000]: return ("bozuk", "DRM korumalı", True) if "ContentProtection" in metin else ("saglam", "", False) if 'type="dynamic"' in metin else ("bozuk", "canlı değil, kayıt", False)
         if not metin.startswith("#EXTM3U"): return "bozuk", "yayın listesi değil", False
         for _ in range(3):
             if re.search(r'KEYFORMAT="(?!identity)', metin): return "bozuk", "DRM korumalı", True
@@ -78,7 +79,11 @@ def yayin(url):
 
 
 def sayfa(url):
-    try: Oturum().al(url, 1024); return "saglam", ""
+    marka = lambda u: re.sub(r"\.(com|net|org|gov|edu|web|tv|info|gen|bel|k12)?(\.?[a-z]{2,})$", "", alan(u)).split(".")[-1]
+    try:
+        son = Oturum().al(url, 1024)[0]
+        # Kapanan kanalın adresi şirketin ya da ilgisiz birinin sitesine gider; aynı adın başka uzantısı taşınmadır.
+        return ("saglam", "") if marka(son) == marka(url) else ("bozuk", f"başka siteye gidiyor: {alan(son)}")
     except urllib.error.HTTPError as e: return ("bozuk" if e.code in (404, 410) or e.code >= 500 else "kisitli"), f"HTTP {e.code}"
     except Exception as e: return hata(e)
 
